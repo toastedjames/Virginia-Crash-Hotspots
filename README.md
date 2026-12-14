@@ -1,5 +1,7 @@
 # Virginia fatal crash hotspots
 
+![Map of Virginia fatal crashes from 2021 to 2023 with the ten highest-count grid cells highlighted](./map.png)
+
 Open map.png for the overview. Load fatal_crashes.geojson and crash_grid.geojson into QGIS and style the grid by crashes. ranked_grid.csv includes cell centers and annual counts.
 
 Source: https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars
